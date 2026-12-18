@@ -1,7 +1,7 @@
 {
  "actions": [],
  "allow_rename": 1,
- "autoname": "APA-{#####}",
+ "autoname": "APA-.#####",
  "creation": "2026-12-17 14:00:08.648293",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -41,20 +41,22 @@
    "fieldtype": "Link",
    "label": "Approver",
    "options": "User",
-   "read_only": 1,
-   "reqd": 1
+   "read_only": 1
   },
   {
+   "default": "Pending",
    "fieldname": "decision",
    "fieldtype": "Select",
    "in_list_view": 1,
    "label": "Decision",
-   "options": "Pending\nApproved\nRejected\nCancelled"
+   "options": "Pending\nApproved\nRejected\nCancelled",
+   "read_only": 1
   },
   {
    "fieldname": "decision_date",
    "fieldtype": "Datetime",
-   "label": "Decision Date"
+   "label": "Decision Date",
+   "read_only": 1
   },
   {
    "fieldname": "comments",
@@ -85,26 +87,32 @@
    "write": 1
   },
   {
-   "create": 1,
-   "delete": 1,
-   "email": 1,
    "export": 1,
    "print": 1,
    "read": 1,
    "report": 1,
-   "role": "Accounts Manager",
-   "share": 1,
-   "write": 1
+   "role": "Accounts Manager"
   },
   {
-   "email": 1,
    "export": 1,
    "print": 1,
    "read": 1,
    "report": 1,
-   "role": "Accounts User",
-   "share": 1,
-   "write": 1
+   "role": "Accounts User"
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "AP Approver L1"
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "AP Approver L2"
   }
  ],
  "row_format": "Dynamic",

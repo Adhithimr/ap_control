@@ -11,11 +11,15 @@
   "reference",
   "debit",
   "credit",
+  "bank_transaction",
+  "suggested_voucher",
   "matched_voucher",
-  "match_status"
+  "match_status",
+  "row_hash"
  ],
  "fields": [
   {
+   "columns": 2,
    "fieldname": "transaction_date",
    "fieldtype": "Date",
    "in_list_view": 1,
@@ -28,13 +32,17 @@
    "label": "Description"
   },
   {
+   "columns": 2,
    "fieldname": "reference",
    "fieldtype": "Data",
+   "in_list_view": 1,
    "label": "Reference"
   },
   {
+   "columns": 1,
    "fieldname": "debit",
    "fieldtype": "Currency",
+   "in_list_view": 1,
    "label": "Debit"
   },
   {
@@ -43,23 +51,50 @@
    "label": "Credit"
   },
   {
+   "fieldname": "bank_transaction",
+   "fieldtype": "Link",
+   "label": "Bank Transaction",
+   "options": "Bank Transaction",
+   "read_only": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "suggested_voucher",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Suggested Voucher",
+   "options": "Payment Entry",
+   "read_only": 1
+  },
+  {
    "fieldname": "matched_voucher",
    "fieldtype": "Link",
    "label": "Matched Voucher",
-   "options": "Payment Entry"
+   "options": "Payment Entry",
+   "read_only": 1
   },
   {
+   "columns": 2,
    "fieldname": "match_status",
    "fieldtype": "Select",
+   "in_list_view": 1,
    "label": "Match Status",
-   "options": "Unmatched\nSuggested\nMatched\nDuplicate"
+   "options": "Unmatched\nSuggested\nMatched\nDuplicate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "row_hash",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Row Hash",
+   "read_only": 1
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2026-12-17 14:45:42.898246",
+ "modified": "2026-12-18 10:56:04.053804",
  "modified_by": "Administrator",
  "module": "AP Control",
  "name": "AP Bank Statement Transaction",

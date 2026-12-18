@@ -1,7 +1,7 @@
 {
  "actions": [],
  "allow_rename": 1,
- "autoname": "APR-{#####}",
+ "autoname": "APR-.#####",
  "creation": "2026-12-17 13:19:38.903673",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -72,9 +72,11 @@
    "reqd": 1
   },
   {
+   "description": "Taxes from the Purchase Order, calculated by ERPNext",
    "fieldname": "tax_amount",
    "fieldtype": "Currency",
-   "label": "Tax Amount"
+   "label": "Tax Amount",
+   "read_only": 1
   },
   {
    "fieldname": "purchase_order",
@@ -101,10 +103,14 @@
    "options": "AP Invoice Review Item"
   },
   {
+   "default": "Draft",
    "fieldname": "status",
    "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
    "label": "Status",
-   "options": "Draft\nException\nPending Approval\nApproved\nRejected\nPurchase Invoice Created"
+   "options": "Draft\nException\nPending Approval\nApproved\nRejected\nPurchase Invoice Created",
+   "read_only": 1
   },
   {
    "fieldname": "remarks",
@@ -114,7 +120,8 @@
   {
    "fieldname": "match_result",
    "fieldtype": "Small Text",
-   "label": "Match Result"
+   "label": "Match Result",
+   "read_only": 1
   },
   {
    "fieldname": "purchase_invoice",
@@ -126,7 +133,18 @@
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
- "links": [],
+ "links": [
+  {
+   "group": "Approval",
+   "link_doctype": "AP Invoice Approval",
+   "link_fieldname": "ap_invoice_review"
+  },
+  {
+   "group": "Logs",
+   "link_doctype": "AP Processing Log",
+   "link_fieldname": "reference_name"
+  }
+ ],
  "modified": "2026-12-17 13:32:32.163449",
  "modified_by": "Administrator",
  "module": "AP Control",
@@ -159,6 +177,7 @@
    "write": 1
   },
   {
+   "create": 1,
    "email": 1,
    "export": 1,
    "print": 1,
@@ -167,6 +186,20 @@
    "role": "Accounts User",
    "share": 1,
    "write": 1
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "AP Approver L1"
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "AP Approver L2"
   }
  ],
  "row_format": "Dynamic",

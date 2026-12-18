@@ -36,13 +36,17 @@
   {
    "fieldname": "approval_level",
    "fieldtype": "Int",
-   "label": "Approval Level"
+   "in_list_view": 1,
+   "label": "Approval Level",
+   "reqd": 1
   },
   {
    "fieldname": "approver_role",
    "fieldtype": "Link",
+   "in_list_view": 1,
    "label": "Approver Role",
-   "options": "Role"
+   "options": "Role",
+   "reqd": 1
   },
   {
    "default": "1",
@@ -86,14 +90,11 @@
    "write": 1
   },
   {
-   "email": 1,
    "export": 1,
    "print": 1,
    "read": 1,
    "report": 1,
-   "role": "Accounts User",
-   "share": 1,
-   "write": 1
+   "role": "Accounts User"
   }
  ],
  "row_format": "Dynamic",

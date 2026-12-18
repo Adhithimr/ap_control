@@ -1,7 +1,7 @@
 {
  "actions": [],
  "allow_rename": 1,
- "autoname": "APB-{#####}",
+ "autoname": "APB-.#####",
  "creation": "2026-12-17 14:30:24.051933",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -41,13 +41,14 @@
    "fieldtype": "Select",
    "in_list_view": 1,
    "label": "Status",
-   "options": "Draft\nProcessed\nPartially Failed",
+   "options": "Draft\nProcessing\nProcessed\nPartially Failed\nFailed",
    "read_only": 1
   },
   {
    "fieldname": "total_amount",
    "fieldtype": "Currency",
-   "label": "Total Amount"
+   "label": "Total Amount",
+   "read_only": 1
   },
   {
    "fieldname": "invoices",

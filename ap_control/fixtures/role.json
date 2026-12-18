@@ -1,0 +1,14 @@
+[
+ {
+  "doctype": "Role",
+  "role_name": "AP Approver L1",
+  "name": "AP Approver L1",
+  "desk_access": 1
+ },
+ {
+  "doctype": "Role",
+  "role_name": "AP Approver L2",
+  "name": "AP Approver L2",
+  "desk_access": 1
+ }
+]

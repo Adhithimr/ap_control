@@ -9,6 +9,7 @@
   "item_code",
   "qty",
   "rate",
+  "amount",
   "po_detail",
   "pr_detail"
  ],
@@ -18,19 +19,30 @@
    "fieldtype": "Link",
    "in_list_view": 1,
    "label": "Item Code",
-   "options": "Item"
+   "options": "Item",
+   "reqd": 1
   },
   {
    "fieldname": "qty",
    "fieldtype": "Float",
    "in_list_view": 1,
-   "label": "Qty"
+   "label": "Qty",
+   "reqd": 1
   },
   {
    "fieldname": "rate",
    "fieldtype": "Currency",
    "in_list_view": 1,
-   "label": "Rate"
+   "label": "Rate",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount",
+   "options": "currency",
+   "read_only": 1
   },
   {
    "fieldname": "po_detail",
@@ -42,7 +54,8 @@
    "fieldname": "pr_detail",
    "fieldtype": "Data",
    "in_list_view": 1,
-   "label": "PR Detail"
+   "label": "PR Detail",
+   "read_only": 1
   }
  ],
  "grid_page_length": 50,

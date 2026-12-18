@@ -1,7 +1,7 @@
 {
  "actions": [],
  "allow_rename": 1,
- "autoname": "APS-{#####}",
+ "autoname": "APS-.#####",
  "creation": "2026-12-17 14:51:11.413433",
  "doctype": "DocType",
  "engine": "InnoDB",
@@ -46,7 +46,8 @@
    "fieldname": "status",
    "fieldtype": "Select",
    "label": "Status",
-   "options": "Draft\nImported\nReconciled"
+   "options": "Draft\nImported\nReconciled",
+   "read_only": 1
   },
   {
    "fieldname": "transactions",
